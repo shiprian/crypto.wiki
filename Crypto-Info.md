@@ -1,1 +1,1 @@
-Welcome to the crypto wiki!
+Welcome to the [crypto](https://tradesilvania.com) wiki!
